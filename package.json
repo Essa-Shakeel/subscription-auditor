@@ -1,0 +1,14 @@
+{
+  "name": "subscription-auditor",
+  "version": "1.0.0",
+  "description": "Find the subscriptions that cost the most per use and see what cancelling saves per year.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/subscription-auditor/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

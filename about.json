@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Converts weekly, monthly, quarterly and yearly prices to one monthly and yearly cost",
+    "Ranks subscriptions by cost per use, never-used ones first",
+    "Shows how much you save per year by cancelling the ones you tick",
+    "Bar chart of yearly cost per subscription",
+    "Saves your list in your browser and exports to CSV"
+  ],
+  "how": "Every price is normalized to a monthly cost (`weekly x 52/12`, `quarterly / 3`, `yearly / 12`). Cost per use is `monthly cost / uses per month`. Items you never use rank first. Savings add up the yearly cost of the items you mark to cancel.",
+  "topics": ["subscriptions", "budgeting", "personal-finance"]
+}
